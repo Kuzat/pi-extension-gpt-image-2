@@ -1,0 +1,7 @@
+{
+  "name": "pi-extension-gpt-image-2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pi extension that adds a gpt_image_2_generate tool",
+  "license": "MIT"
+}
