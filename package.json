@@ -1,7 +1,18 @@
 {
-  "name": "pi-extension-gpt-image-2",
+  "name": "@kuzat/pi-extension-gpt-image-2",
   "version": "0.1.0",
-  "private": true,
   "description": "Pi extension that adds a gpt_image_2_generate tool",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "files": ["extensions", "README.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

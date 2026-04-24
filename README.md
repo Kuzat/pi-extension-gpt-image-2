@@ -19,7 +19,19 @@ Pi extension that adds a `gpt_image_2_generate` tool for generating images with 
 - Pi
 - `OPENAI_API_KEY` available in the environment of the `pi` process
 
-## Install (local)
+## Install from npm (recommended)
+
+```bash
+pi install npm:@kuzat/pi-extension-gpt-image-2
+```
+
+Then reload Pi:
+
+```text
+/reload
+```
+
+## Install (local dev)
 
 Option A: Copy into your Pi extensions directory:
 
@@ -31,12 +43,6 @@ Option B: Symlink for easier updates:
 
 ```bash
 ln -sf "$(pwd)/extensions/gpt-image-2.ts" ~/.pi/agent/extensions/gpt-image-2.ts
-```
-
-Then reload Pi:
-
-```text
-/reload
 ```
 
 ## Usage
@@ -52,6 +58,19 @@ If you explicitly ask to open/view the image, Pi should call the tool with `open
 ## Security
 
 Do not paste API keys in chat or commit them to git. Prefer exporting keys in your shell environment or using a local env manager.
+
+## Publish
+
+```bash
+npm login
+npm publish
+```
+
+After publishing, users can install with:
+
+```bash
+pi install npm:@kuzat/pi-extension-gpt-image-2
+```
 
 ## License
 
